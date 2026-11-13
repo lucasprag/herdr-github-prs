@@ -44,3 +44,13 @@ The panel fills a block, normally a side panel stack, on the theme's `chrome` ba
 - **GitHub search doesn't fail on a bad query;** it answers with no results.
 - **Herdr's input is one line.** Long queries scroll; the defaults put the panel filters first so the part that tells sections apart is visible.
 - **No panel until a layout has a block for it:** `{ "id": "prs", "type": "block", "content": { "mod": "github-prs" } }` in a side panel stack, and a button running `layout.select { stack, child: "prs" }` and `layout.show`. Shipped layouts and mods are read-only: clone first.
+
+## Done when
+
+- `herdr-app check` passes on `mods/github-prs`, and `node --test` passes in the repo.
+- With `gh` logged in, the panel shows the seven default sections with counts, your open PRs under the section for their stage, avatars and CI marks included, and the header pill counts each open PR once.
+- A PR that asks for your review directly, or of one of your teams you haven't approved for, shows under "Needs your review"; once you approve for the team, it leaves on the next refresh.
+- Clicking a PR opens it in the browser; clicking a section header folds and opens it.
+- Settings → Add a section named "Mine" with `is:pr is:open author:@me -stage:draft`, move it to the top and Save: it shows first, with its own count. A query like `is:pr stage:someday` shows "stage:someday isn't one of …" and blocks Save.
+- Restore defaults brings back the seven sections; Cancel leaves the saved ones as they were.
+- `herdr-app do 'github-prs.add-section:Bad=is:pr stage:nope'` adds a section whose error shows under its header.
