@@ -9,12 +9,7 @@ shows its state icon, title, CI check, author, repo, number, how long since it
 last moved, and a status word (Approved, Conflicts, Changes requested, Queued
 #2…). Click one to open it in the browser.
 
-<table>
-  <tr>
-    <td valign="top"><img src="screenshots/list.png" width="310" alt="The panel with five open PRs, in pipeline order: two under Needs your review, one each under Your drafts, Ready to merge and In merge queue, and three under Merged today"></td>
-    <td valign="top"><img src="app/preview.png" width="310" alt="Settings: six sections, each a name and a GitHub search, with buttons to reorder, delete, add a section and restore the defaults"></td>
-  </tr>
-</table>
+<img src="screenshots/list.png" width="520" alt="The panel with five open PRs, in pipeline order: two under Needs your review, one each under Your drafts, Ready to merge and In merge queue, and three under Merged today">
 
 ## Requirements
 
@@ -79,6 +74,8 @@ your own from draft to merged:
 | Ready to merge | `stage:approved author:@me …` |
 | In merge queue | `stage:queued author:@me …` |
 | Merged today | `merged:>=@today author:@me is:pr is:merged archived:false` |
+
+<img src="app/preview.png" width="520" alt="Settings: six sections, each a name and a GitHub search, with buttons to reorder, delete, add a section and restore the defaults">
 
 A query goes to GitHub as written, so [GitHub's search
 syntax](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests)
