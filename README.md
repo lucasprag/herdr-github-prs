@@ -9,11 +9,13 @@ shows its state icon, title, CI check, author, repo, number, how long since it
 last moved, and a status word (Approved, Conflicts, Changes requested, Queued
 #2…). Click one to open it in the browser.
 
-<p>
-  <img src="screenshots/list.png" width="400" alt="The panel with five open PRs: two under Needs your review, one each under Ready to merge, In merge queue and Your drafts, and three under Merged today">
-  <img src="app/preview.png" width="400" alt="Settings: seven sections, each a name and a GitHub search, with buttons to reorder, delete, add a section and restore the defaults">
-  <img src="screenshots/help.png" width="400" alt="The query syntax page: GitHub's search syntax plus the panel's dates and filters">
-</p>
+<table>
+  <tr>
+    <td valign="top"><img src="screenshots/list.png" width="250" alt="The panel with five open PRs: two under Needs your review, one each under Ready to merge, In merge queue and Your drafts, and three under Merged today"></td>
+    <td valign="top"><img src="app/preview.png" width="250" alt="Settings: seven sections, each a name and a GitHub search, with buttons to reorder, delete, add a section and restore the defaults"></td>
+    <td valign="top"><img src="screenshots/help.png" width="250" alt="The query syntax page: GitHub's search syntax plus the panel's dates and filters"></td>
+  </tr>
+</table>
 
 ## Requirements
 
