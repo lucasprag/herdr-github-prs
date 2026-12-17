@@ -67,16 +67,17 @@ last moved, and a status word (Approved, Conflicts, Changes requested, Queued
 
 Sections live in **Settings** (the gear), where you can rename them, edit
 their queries, reorder them, delete them, add new ones, or restore the
-defaults. Out of the box there are seven:
+defaults. Out of the box there are seven: PRs that need your review, then
+your own from draft to merged:
 
 | Section | Query |
 |---|---|
 | Needs your review | `requested:@me,team review-requested:@me -author:@me is:pr is:open archived:false updated:>=@today-30d` |
-| Needs action | `stage:conflicts,changes,failing author:@me is:pr is:open archived:false updated:>=@today-30d` |
-| Ready to merge | `stage:approved author:@me …` (same as above) |
-| In merge queue | `stage:queued author:@me …` |
+| Your drafts | `stage:draft author:@me is:pr is:open archived:false updated:>=@today-30d` |
+| Needs action | `stage:conflicts,changes,failing author:@me …` (same as above) |
 | Waiting for review | `stage:waiting author:@me …` |
-| Your drafts | `stage:draft author:@me …` |
+| Ready to merge | `stage:approved author:@me …` |
+| In merge queue | `stage:queued author:@me …` |
 | Merged today | `merged:>=@today author:@me is:pr is:merged archived:false` |
 
 A query goes to GitHub as written, so [GitHub's search

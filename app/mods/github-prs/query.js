@@ -29,11 +29,11 @@ const MINE = "author:@me is:pr is:open archived:false updated:>=@today-30d";
 
 export const DEFAULT_SECTIONS = [
   { id: "review", name: "Needs your review", query: "requested:@me,team review-requested:@me -author:@me is:pr is:open archived:false updated:>=@today-30d" },
+  { id: "drafts", name: "Your drafts", query: `stage:draft ${MINE}` },
   { id: "action", name: "Needs action", query: `stage:conflicts,changes,failing ${MINE}` },
+  { id: "waiting", name: "Waiting for review", query: `stage:waiting ${MINE}` },
   { id: "merge", name: "Ready to merge", query: `stage:approved ${MINE}` },
   { id: "queue", name: "In merge queue", query: `stage:queued ${MINE}` },
-  { id: "waiting", name: "Waiting for review", query: `stage:waiting ${MINE}` },
-  { id: "drafts", name: "Your drafts", query: `stage:draft ${MINE}` },
   { id: "merged", name: "Merged today", query: "merged:>=@today author:@me is:pr is:merged archived:false" },
 ];
 
