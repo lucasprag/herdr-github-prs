@@ -11,9 +11,8 @@ last moved, and a status word (Approved, Conflicts, Changes requested, Queued
 
 <table>
   <tr>
-    <td valign="top"><img src="screenshots/list.png" width="250" alt="The panel with five open PRs: two under Needs your review, one each under Ready to merge, In merge queue and Your drafts, and three under Merged today"></td>
-    <td valign="top"><img src="app/preview.png" width="250" alt="Settings: seven sections, each a name and a GitHub search, with buttons to reorder, delete, add a section and restore the defaults"></td>
-    <td valign="top"><img src="screenshots/help.png" width="250" alt="The query syntax page: GitHub's search syntax plus the panel's dates and filters"></td>
+    <td valign="top"><img src="screenshots/list.png" width="310" alt="The panel with five open PRs, in pipeline order: two under Needs your review, one each under Your drafts, Ready to merge and In merge queue, and three under Merged today"></td>
+    <td valign="top"><img src="app/preview.png" width="310" alt="Settings: six sections, each a name and a GitHub search, with buttons to reorder, delete, add a section and restore the defaults"></td>
   </tr>
 </table>
 
